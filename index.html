@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ember Room — Nightclub & Lounge</title>
+  <meta name="description" content="Ember Room is a late-night club and lounge. Live DJs, signature cocktails, private tables.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="logo">Ember<span>Room</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">The Room</a>
+      <a href="#nights">Nights</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#menu">Bar</a>
+      <a href="#faq">Info</a>
+      <a href="#book" class="btn btn-small">Reserve</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="hero-inner">
+        <p class="eyebrow reveal">Open Thu — Sun &nbsp;·&nbsp; 9 PM till late</p>
+        <h1 class="reveal">The night starts<br>when you <em>walk in.</em></h1>
+        <p class="hero-sub reveal">Low light, loud sound, good company. A members-style lounge with resident DJs, hand-built cocktails and tables that actually feel private.</p>
+        <div class="hero-cta reveal">
+          <a href="#book" class="btn">Reserve a table</a>
+          <a href="#nights" class="link-arrow">See this week <span>→</span></a>
+        </div>
+      </div>
+      <div class="scroll-hint"><span></span></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Resident DJs</span><span>Signature cocktails</span><span>Private tables</span><span>Late licence</span><span>Guest list</span><span>Live percussion</span>
+        <span>Resident DJs</span><span>Signature cocktails</span><span>Private tables</span><span>Late licence</span><span>Guest list</span><span>Live percussion</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="wrap about-grid">
+        <div class="about-text">
+          <p class="eyebrow reveal">The Room</p>
+          <h2 class="reveal">Built for the hours <br>after midnight.</h2>
+          <p class="reveal">Ember Room is a 400-capacity club with a warm, dark interior, a custom sound system and a bar team that takes cocktails seriously. No velvet-rope theatrics — just a well-run room where the music is the main event.</p>
+          <p class="reveal">Every Thursday to Sunday we bring in resident and touring DJs across house, afro, Bollywood remixes and open format, so there is always a reason to come back.</p>
+        </div>
+        <div class="stats">
+          <div class="stat reveal"><b data-count="400">0</b><span>Guest capacity</span></div>
+          <div class="stat reveal"><b data-count="4">0</b><span>Nights a week</span></div>
+          <div class="stat reveal"><b data-count="32">0</b><span>Signature drinks</span></div>
+          <div class="stat reveal"><b data-count="12">0</b><span>VIP tables</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NIGHTS -->
+    <section class="section nights" id="nights">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow reveal">Weekly programme</p>
+            <h2 class="reveal">Four nights. <em>Four moods.</em></h2>
+          </div>
+          <div class="filters reveal" role="tablist">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="house">House</button>
+            <button class="chip" data-filter="open">Open format</button>
+            <button class="chip" data-filter="live">Live</button>
+          </div>
+        </div>
+
+        <div class="event-list" id="eventList">
+          <article class="event reveal" data-cat="open">
+            <div class="ev-day"><b>Thu</b><span>Warm-up</span></div>
+            <div class="ev-body">
+              <h3>Thirsty Thursday</h3>
+              <p>Open-format sets, two-for-one classics until 11 PM. The easiest way to start the weekend.</p>
+            </div>
+            <div class="ev-meta"><span>DJ Aarav</span><span>Entry free before 10:30</span></div>
+            <a href="#book" class="ev-go" aria-label="Reserve for Thursday">→</a>
+          </article>
+
+          <article class="event reveal" data-cat="house">
+            <div class="ev-day"><b>Fri</b><span>Main night</span></div>
+            <div class="ev-body">
+              <h3>Slow Burn</h3>
+              <p>Deep and melodic house, building until close. Guest DJ every first Friday of the month.</p>
+            </div>
+            <div class="ev-meta"><span>Resident: Mira K.</span><span>Entry ₹800 · stag ₹1,500</span></div>
+            <a href="#book" class="ev-go" aria-label="Reserve for Friday">→</a>
+          </article>
+
+          <article class="event reveal" data-cat="live">
+            <div class="ev-day"><b>Sat</b><span>Headline</span></div>
+            <div class="ev-body">
+              <h3>Ember Live</h3>
+              <p>DJ plus live percussion and sax. Our biggest night, so tables go early.</p>
+            </div>
+            <div class="ev-meta"><span>Rotating headliner</span><span>Entry ₹1,000 · stag ₹2,000</span></div>
+            <a href="#book" class="ev-go" aria-label="Reserve for Saturday">→</a>
+          </article>
+
+          <article class="event reveal" data-cat="house">
+            <div class="ev-day"><b>Sun</b><span>Wind-down</span></div>
+            <div class="ev-body">
+              <h3>Golden Hour Sessions</h3>
+              <p>Sunset to midnight. Afro-house, soulful grooves, long tables and slower cocktails.</p>
+            </div>
+            <div class="ev-meta"><span>DJ Neel &amp; friends</span><span>Free entry</span></div>
+            <a href="#book" class="ev-go" aria-label="Reserve for Sunday">→</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section gallery" id="gallery">
+      <div class="wrap">
+        <p class="eyebrow reveal">Inside</p>
+        <h2 class="reveal">A look around.</h2>
+        <!-- Replace each .tile background with a real photo: style="background-image:url('photo.jpg')" -->
+        <div class="grid">
+          <figure class="tile t1 reveal"><figcaption>Main floor</figcaption></figure>
+          <figure class="tile t2 reveal"><figcaption>The bar</figcaption></figure>
+          <figure class="tile t3 reveal"><figcaption>DJ booth</figcaption></figure>
+          <figure class="tile t4 reveal"><figcaption>Lounge tables</figcaption></figure>
+          <figure class="tile t5 reveal"><figcaption>Terrace</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section menu" id="menu">
+      <div class="wrap menu-grid">
+        <div>
+          <p class="eyebrow reveal">The bar</p>
+          <h2 class="reveal">Drinks worth<br>the wait.</h2>
+          <p class="reveal">Small-batch syrups, clear ice, no shortcuts. Ask the bartender for something off-menu.</p>
+        </div>
+        <ul class="menu-list">
+          <li class="reveal"><div><h4>Ember Old Fashioned</h4><p>Smoked bourbon, jaggery, orange oil</p></div><b>₹750</b></li>
+          <li class="reveal"><div><h4>Midnight Mule</h4><p>Vodka, ginger, black lime, soda</p></div><b>₹650</b></li>
+          <li class="reveal"><div><h4>Saffron Sour</h4><p>Gin, saffron, lemon, egg white</p></div><b>₹700</b></li>
+          <li class="reveal"><div><h4>Slow Burn Negroni</h4><p>Aged gin, bitter, sweet vermouth, charred peel</p></div><b>₹800</b></li>
+          <li class="reveal"><div><h4>Zero Proof Spritz</h4><p>Hibiscus, tonic, rosemary</p></div><b>₹450</b></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section book" id="book">
+      <div class="wrap book-grid">
+        <div class="book-text">
+          <p class="eyebrow reveal">Reservations</p>
+          <h2 class="reveal">Hold your table.</h2>
+          <p class="reveal">Send a request and our host will confirm on WhatsApp within a few hours. Tables are held until 11:00 PM.</p>
+          <ul class="book-points reveal">
+            <li>Minimum spend applies on tables</li>
+            <li>Groups of 8+ get a dedicated host</li>
+            <li>Birthdays and celebrations welcome</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="bookForm" novalidate>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <small class="err"></small>
+          </div>
+          <div class="field">
+            <label for="phone">Phone / WhatsApp</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            <small class="err"></small>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="date">Date</label>
+              <input id="date" name="date" type="date" required>
+              <small class="err"></small>
+            </div>
+            <div class="field">
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests">
+                <option>2</option><option>3–4</option><option>5–6</option><option>7–10</option><option>10+</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="note">Occasion (optional)</label>
+            <input id="note" name="note" type="text" placeholder="Birthday, team night, just because…">
+          </div>
+          <button type="submit" class="btn btn-full">Request table</button>
+          <p class="form-ok" id="formOk" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="wrap faq-wrap">
+        <div>
+          <p class="eyebrow reveal">Good to know</p>
+          <h2 class="reveal">Before you come.</h2>
+        </div>
+        <div class="accordion">
+          <div class="acc reveal">
+            <button class="acc-q" aria-expanded="false">What is the dress code?<i></i></button>
+            <div class="acc-a"><p>Smart casual. No sportswear, flip-flops or sleeveless tees for men. We want you comfortable, but dressed like you made a plan.</p></div>
+          </div>
+          <div class="acc reveal">
+            <button class="acc-q" aria-expanded="false">Is there an age limit?<i></i></button>
+            <div class="acc-a"><p>21+ only. Please carry a valid government photo ID — it will be checked at the door.</p></div>
+          </div>
+          <div class="acc reveal">
+            <button class="acc-q" aria-expanded="false">Do you take walk-ins?<i></i></button>
+            <div class="acc-a"><p>Yes, subject to capacity. On Fridays and Saturdays we recommend arriving before 10:30 PM or reserving a table.</p></div>
+          </div>
+          <div class="acc reveal">
+            <button class="acc-q" aria-expanded="false">Can we host a private event?<i></i></button>
+            <div class="acc-a"><p>Absolutely. We host birthdays, brand nights and corporate evenings. Send a request above and mention the date and group size.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap foot-grid">
+      <div>
+        <a href="#top" class="logo">Ember<span>Room</span></a>
+        <p class="foot-note">Please drink responsibly. Entry at management's discretion.</p>
+      </div>
+      <div>
+        <h5>Visit</h5>
+        <p>21 Station Road<br>Your City, 000 000</p>
+      </div>
+      <div>
+        <h5>Hours</h5>
+        <p>Thu – Sun<br>9 PM – 3 AM</p>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <p>+91 00000 00000<br>hello@emberroom.example</p>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">
+      <span>© <span id="year"></span> Ember Room. All rights reserved.</span>
+      <span>Instagram · WhatsApp</span>
+    </div>
+  </footer>
+
+<script>
+(function () {
+  // Year in footer
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Nav: solid background after scrolling
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Mobile menu
+  const burger = document.getElementById('burger');
+  const links = document.getElementById('navLinks');
+  burger.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    document.body.classList.toggle('lock', open);
+  });
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    links.classList.remove('open');
+    burger.classList.remove('open');
+    burger.setAttribute('aria-expanded', false);
+    document.body.classList.remove('lock');
+  }));
+
+  // Scroll reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    io.observe(el);
+  });
+
+  // Count-up numbers
+  const counters = document.querySelectorAll('[data-count]');
+  const co = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      const el = e.target, end = +el.dataset.count, dur = 1400, t0 = performance.now();
+      const tick = (t) => {
+        const p = Math.min((t - t0) / dur, 1);
+        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+      co.unobserve(el);
+    });
+  }, { threshold: 0.6 });
+  counters.forEach(c => co.observe(c));
+
+  // Event filters
+  const chips = document.querySelectorAll('.chip');
+  const events = document.querySelectorAll('.event');
+  chips.forEach(chip => chip.addEventListener('click', () => {
+    chips.forEach(c => c.classList.remove('active'));
+    chip.classList.add('active');
+    const f = chip.dataset.filter;
+    events.forEach(ev => {
+      const show = f === 'all' || ev.dataset.cat === f;
+      ev.classList.toggle('hide', !show);
+    });
+  }));
+
+  // FAQ accordion
+  document.querySelectorAll('.acc-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      const panel = item.querySelector('.acc-a');
+      const open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : null;
+    });
+  });
+
+  // Booking form
+  const form = document.getElementById('bookForm');
+  const ok = document.getElementById('formOk');
+  const dateInput = document.getElementById('date');
+  dateInput.min = new Date().toISOString().split('T')[0];
+
+  const rules = {
+    name:  v => v.trim().length >= 2 || 'Please enter your name.',
+    phone: v => /^[+]?[\d\s-]{8,15}$/.test(v.trim()) || 'Enter a valid phone number.',
+    date:  v => !!v || 'Pick a date.'
+  };
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    let valid = true;
+    Object.keys(rules).forEach(id => {
+      const input = form.elements[id];
+      const field = input.closest('.field');
+      const res = rules[id](input.value);
+      field.classList.toggle('invalid', res !== true);
+      field.querySelector('.err').textContent = res === true ? '' : res;
+      if (res !== true) valid = false;
+    });
+    if (!valid) return;
+
+    // Hook your backend / WhatsApp / email service here.
+    const name = form.elements.name.value.trim().split(' ')[0];
+    ok.textContent = `Thanks, ${name}. Your request is in — we'll confirm shortly.`;
+    ok.classList.add('show');
+    form.reset();
+  });
+  form.addEventListener('input', (e) => {
+    const f = e.target.closest('.field');
+    if (f) { f.classList.remove('invalid'); const s = f.querySelector('.err'); if (s) s.textContent = ''; }
+  });
+
+  // Subtle parallax on hero orbs
+  const orbs = document.querySelectorAll('.orb');
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    window.addEventListener('mousemove', (e) => {
+      const x = (e.clientX / innerWidth - 0.5), y = (e.clientY / innerHeight - 0.5);
+      orbs.forEach((o, i) => {
+        const k = (i + 1) * 28;
+        o.style.translate = `${x * k}px ${y * k}px`;
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
